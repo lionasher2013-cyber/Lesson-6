@@ -1,49 +1,55 @@
 <!DOCTYPE html>
 <html>
-<head>   <title>Forms</title>
+
+<head>
+    <title>Forms</title>
 </head>
+
 <body>
     <h1>Book Donation Form</h1>
-<form>
 
-    <fieldset>
-        <legend>Donor Details</legend>
-        <label>Your Name</label><br>
-        <input type="text"><br>
-        <label>Donor ID</label><br>
-        <input type="password"><br>
-        <label>Donation Date</label><br>
-        <input type="date"><br>
-    </fieldset>
+    <form>
 
-    <fieldset>
-        <legend>Book Details</legend>
-        <label>Book Category</label><br>
-        <select>
-            <option>Fiction</option>
-            <option>Science</option>
-            <option>History</option>
-            <option>Education</option>
-        </select><br>
+        <fieldset>
+            <legend>Donor Details</legend>
+            <label>Your Name</label><br>
+            <input type="text"><br>
+            <label>Donor ID</label><br>
+            <input type="password"><br>
+            <label>Donation Date</label><br>
+            <input type="date"><br>
+        </fieldset>
 
-        <label>Book Condition</label><br>
-        <input type="radio" name="condition"> Like New<br>
-        <input type="radio" name="condition"> Good<br>
-        <input type="radio" name="condition"> Used<br>
+        <fieldset>
+            <legend>Book Details</legend>
+            <label>Book Category</label><br>
+            <select>
+                <option>Fiction</option>
+                <option>Science</option>
+                <option>History</option>
+                <option>Education</option>
+            </select><br>
 
-        <label>Book Title or Notes</label><br>
-        <textarea rows="3" cols="35"></textarea><br>
-    </fieldset>
+            <label>Book Condition</label><br>
+            <input type="radio" name="condition"> Like New<br>
+            <input type="radio" name="condition"> Good<br>
+            <input type="radio" name="condition"> Used<br>
 
-    <fieldset>
-        <legend>Drop-Off Day</legend>
-        <input type="checkbox"> Monday<br>
-        <input type="checkbox"> Wednesday<br>
-        <input type="checkbox"> Friday<br>
-    </fieldset>
+            <label>Book Title or Notes</label><br>
+            <textarea rows="3" cols="35"></textarea><br>
+        </fieldset>
 
-    <input type="submit" value="Donate My Book">
+        <fieldset>
+            <legend>Drop-Off Day</legend>
+            <input type="checkbox"> Monday<br>
+            <input type="checkbox"> Wednesday<br>
+            <input type="checkbox"> Friday<br>
+        </fieldset>
 
-</form>
+        <input type="submit" value="Donate My Book">
+
+    </form>
+
 </body>
+
 </html>
